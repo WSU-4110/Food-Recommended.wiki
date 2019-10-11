@@ -1,1 +1,83 @@
-Welcome to the Food-Recommended wiki!
+**Sprint Goal:**
+To implement the body of the UI. Create five functionality for the app combined with researching application fundamentals. Finish the required classes.
+
+**Team Capacity :**
+
+_Max:_
+
+Week 1:
+2 Hours = Java (+ Research)
+3 Hours = Argo UML + Android Studio Set-Up
+
+Week 2:
+5 Hours = Java Implementation
+
+Week 3:
+3 Hours = Reaccess prioritization of Functions
+3 Hours = Emulate with Android Studio code
+
+_Zack:_
+
+Week 1:
+2 hours - Study Java/Android Study
+4 hours - Argo UML
+
+Week 2:
+2 hours - Work on UML
+4 hours - Build backend functions for View Menu requirement
+
+Week 3:
+2 hours - Integrate View Menu requirement into Android Studio
+4 hours - Build backend functions for Edit Menu requirement
+
+_Nadia:_
+
+Week 1:
+2 Hours- Phonegap set up
+3 hours- Argo UML 
+   
+Week 2:
+2 hours- Research on PhoneGap development 
+2 hours- Learn basic javascript
+3 hours- Interface design of home screen 
+
+Week 3:
+3 hours- Home screen development
+3 hours- Research on how to integrate PhoneGap and Android Studio
+                                                      
+_Collin:_
+
+Week 1:
+2 Hours - learn Java basics.
+2 Hours - Study Argo Uml.
+1 Hours - Research creating and hosting server.
+
+Week 2:
+2 Hours - Research database/my sql.
+2 Hours - Research hosting a server.
+2 Hours - Research connecting database to server and application.
+
+Week 3:
+2 Hours - Create basic database schema.
+4 Hours - Create basic server api to connect to app with database.
+
+
+**Stories:**
+
+-As a server, I want to be able to store community data so that the data given can be stored for later use.
+
+-As a server l, want to be able accessible so that the data stored can be used in the app.
+
+-As a restaurant, I want to see my menu from a user’s perspective, so that I can see what works or doesn’t work. 
+
+-As a user, I want to be able to filter out my choices of restaurants by category, so that I can find a restaurant that I’m looking for as quickly as possible.
+
+-As a user, I want to be able to see restaurant details, so that I can have information to help me make my decision on which restaurant to choose.
+
+-As a user, I want to be able to input my location, so that I can access all of the app's features without sharing my phone's location with the app. 
+
+-As a user, I want to be able to rate restaurants and submit reviews, so that I can post my opinion about a restaurant and access value to my experience.
+
+-As a restaurant, I want a unique banner to be presented, so that I can gain the attention of customers.
+
+-As a user, I want the app to be simple and easy to use so that I will have the knowledge on how to operate the app and expect the desired output from my activity. 
