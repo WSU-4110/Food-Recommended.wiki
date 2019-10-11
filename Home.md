@@ -81,3 +81,20 @@ Week 3:
 -As a restaurant, I want a unique banner to be presented, so that I can gain the attention of customers.
 
 -As a user, I want the app to be simple and easy to use so that I will have the knowledge on how to operate the app and expect the desired output from my activity. 
+
+**Meetings:**
+10/10/19 8:00 PM - ... PM;
+_Retrospective:_
+* We all agreed that we undershot our goals for sprint one, but we have a good foundation to go off of. 
+* Max: He was able to research different emulations through Android Studio. And he accomplished some implementations but wants to complete more.
+* Zack: He was able to create the foundation for the objects in the classes. He wants to work on some Javascript to implement into the UI.
+* Nadia: She was able to create a prototype search bar, but decided to focus on other parts of the UI. She accomplished a functioning local page written in HTML/CSS and wants to look into Javascript.
+* Collin: He was able to decide on the database technology, as well as creating the schema for the MySQL. He wants to work on PHP scripts and MySQL to connect the database to the app.
+
+_Sprint 2 Review:_
+* Create an API and have it connect to the server
+* Create more unique features such as: Comparison Screen, GPS location, and bringing up Restaurant Menus.
+* Implement more detailed options for users in the UI.
+
+
+
