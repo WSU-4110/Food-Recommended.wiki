@@ -97,7 +97,9 @@ _Sprint 2 Review:_
 * Implement more detailed options for users in the UI.
 
 10/15/19 7:00 PM - 8:00 PM
+
 _Topic: _
+
 * Talked about goals completed this week such as pushing code, working on PHP, MySQL, and Javascript.
 * Major point of concern: Access from the internet, due to port forwarding issues, will bring up next week as a point of the topic.
 
