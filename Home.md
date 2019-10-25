@@ -103,3 +103,11 @@ _Topic: _
 * Talked about goals completed this week such as pushing code, working on PHP, MySQL, and Javascript.
 * Major point of concern: Access from the internet, due to port forwarding issues, will bring up next week as a point of the topic.
 
+
+10/25/19 7:30 PM - 8:45 PM
+
+_Topic:_
+
+* Talked about prioritizing and reorganizing the GitHub page. Created our own branches.
+* Was able to fully emulate a working demo through the Android Studio app. 
+
