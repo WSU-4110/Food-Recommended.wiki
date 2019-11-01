@@ -111,3 +111,12 @@ _Topic:_
 * Talked about prioritizing and reorganizing the GitHub page. Created our own branches.
 * Was able to fully emulate a working demo through the Android Studio app. 
 
+10/31/19 7:30 PM - 8:45 PM 
+
+_Topic: Post-Sprint 2_
+
+* Push Nadia's newest changes in the HTML/CSS/Javascript so Max can make the changes to the Android Studio
+* Collin will push his REST API Py code so we can start doing our tests this Tuesday (11/5/19)
+* Zachary will share his newest feature (Login - "Test Database" ... To get to the next page [Menu]).
+* Javascript Interface for Max, both ways from Java -> HTML, and HTML -> Java.
+* Discussing more schemas on Collin's end, so we're able to test deeper into the app.
