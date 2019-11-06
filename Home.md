@@ -120,3 +120,9 @@ _Topic: Post-Sprint 2_
 * Zachary will share his newest feature (Login - "Test Database" ... To get to the next page [Menu]).
 * Javascript Interface for Max, both ways from Java -> HTML, and HTML -> Java.
 * Discussing more schemas on Collin's end, so we're able to test deeper into the app.
+
+_Topic: Meeting 11/5/2019_
+
+* We need to explore RETROFit, used to create HTTP requests for connecting to Collin's API.
+* Collin pushed his Python Code for the REST API and installing the required frameworks for Django to run it through Android Studio.
+* Max Need's to: Push entire project into Github, Re-Download Python, and still work on Javascript.
