@@ -121,8 +121,15 @@ _Topic: Post-Sprint 2_
 * Javascript Interface for Max, both ways from Java -> HTML, and HTML -> Java.
 * Discussing more schemas on Collin's end, so we're able to test deeper into the app.
 
-_Topic: Meeting 11/5/2019_
+_Topic: Meeting 11/5/2019 7:00 PM - 8:00 PM_
 
-* We need to explore RETROFit, used to create HTTP requests for connecting to Collin's API.
+* We need to explore RETROFIT, used to create HTTP requests for connecting to Collin's API.
 * Collin pushed his Python Code for the REST API and installing the required frameworks for Django to run it through Android Studio.
 * Max Need's to: Push entire project into Github, Re-Download Python, and still work on Javascript.
+
+_Topic: Meeting 11/7/2019 7:00 PM - 8:45 PM_
+
+* Research RETROFIT, designated towards the group. 
+* Max is diverting from Javascript Interface, Zach is taking the role.
+* Nadia is working on User Profile Page. 
+
