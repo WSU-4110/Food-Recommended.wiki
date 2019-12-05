@@ -82,6 +82,18 @@ Week 3:
 
 -As a user, I want the app to be simple and easy to use so that I will have the knowledge on how to operate the app and expect the desired output from my activity. 
 
+_Retrospective_
+
+*
+*
+*
+
+_Topic:_
+
+*
+*
+*
+
 **Meetings:**
 10/10/19 8:00 PM - 9:00 PM;
 _Retrospective:_
@@ -96,9 +108,21 @@ _Sprint 2 Review:_
 * Create more unique features such as: Comparison Screen, GPS location, and bringing up Restaurant Menus.
 * Implement more detailed options for users in the UI.
 
-10/15/19 7:00 PM - 8:00 PM
 
-_Topic: _
+_Retrospective_
+
+* Sprint three was great for implementation.
+* Everyone fulfilled their goals for certain implementations.
+
+_Sprint 3 Review:_
+
+* GPS Locator was fixed
+* Database was connected
+* Implementation of other classes
+
+
+
+_Topic: 10/15/19 7:00 PM - 8:00 PM_
 
 * Talked about goals completed this week such as pushing code, working on PHP, MySQL, and Javascript.
 * Major point of concern: Access from the internet, due to port forwarding issues, will bring up next week as a point of the topic.
