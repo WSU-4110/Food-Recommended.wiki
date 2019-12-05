@@ -157,3 +157,5 @@ _Topic: Meeting 11/7/2019 7:00 PM - 8:45 PM_
 * Max is diverting from Javascript Interface, Zach is taking the role.
 * Nadia is working on User Profile Page. 
 
+_Topic: Meeting 11/21/2019 Post-Sprint 3_
+
