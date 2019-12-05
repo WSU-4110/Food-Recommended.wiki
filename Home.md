@@ -82,18 +82,6 @@ Week 3:
 
 -As a user, I want the app to be simple and easy to use so that I will have the knowledge on how to operate the app and expect the desired output from my activity. 
 
-_Retrospective_
-
-*
-*
-*
-
-_Topic:_
-
-*
-*
-*
-
 **Meetings:**
 10/10/19 8:00 PM - 9:00 PM;
 _Retrospective:_
@@ -156,6 +144,12 @@ _Topic: Meeting 11/7/2019 7:00 PM - 8:45 PM_
 * Research RETROFIT, designated towards the group. 
 * Max is diverting from Javascript Interface, Zach is taking the role.
 * Nadia is working on User Profile Page. 
+
+_Topic: Meeting 11/14/2019 7:00 PM - 8:45 PM_
+
+* Implemented validation for user inputs.
+* Got "get" to work for retrofit.
+* Made strides on html and css.
 
 _Topic: Meeting 11/21/2019 Post-Sprint 3_
 
