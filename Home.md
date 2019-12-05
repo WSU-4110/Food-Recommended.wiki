@@ -159,3 +159,6 @@ _Topic: Meeting 11/7/2019 7:00 PM - 8:45 PM_
 
 _Topic: Meeting 11/21/2019 Post-Sprint 3_
 
+* Worked on adding retofit to the app.
+* Finalized the database and schema.
+* Worked on bringing java objects to html.
