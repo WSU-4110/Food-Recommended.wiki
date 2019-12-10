@@ -133,6 +133,11 @@ _Topic: Post-Sprint 2_
 * Javascript Interface for Max, both ways from Java -> HTML, and HTML -> Java.
 * Discussing more schemas on Collin's end, so we're able to test deeper into the app.
 
+__Topic: Sprint 3 goals_
+
+* Implement login and signup with retrofit to work on the server.
+* Implement restaurant search with retrofit to work on the server.
+
 _Topic: Meeting 11/5/2019 7:00 PM - 8:00 PM_
 
 * We need to explore RETROFIT, used to create HTTP requests for connecting to Collin's API.
